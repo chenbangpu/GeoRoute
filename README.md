@@ -6,7 +6,7 @@
 |---|---|---|---:|
 | GeoRoute · Qwen3-VL-2B | VSI-Bench, 5,130 questions | 32 ordered images, letterboxed to 448 × 448 | **69.431** |
 
-The score is the task macro-average of the original final branch run under the independent-image evaluation protocol. The repository contains the method, its graph builder, a full-parameter SFT entry point and the VSI-Bench / ReVSI evaluators. [Interactive project page](https://chenbangpu.github.io/GeoRoute/)
+The score is the task macro-average of the original final branch run under the independent-image evaluation protocol. The repository contains the method, its graph builder, a full-parameter SFT entry point and the VSI-Bench / ReVSI evaluators. [Final weights](https://huggingface.co/bangpu/GeoRoute-Qwen3-VL-2B) · [Interactive project page](https://chenbangpu.github.io/GeoRoute/)
 
 ## Quickstart
 
@@ -61,6 +61,8 @@ One epoch, effective batch 64, microbatch 2 per GPU, sample-mean completion loss
 python run.py eval --checkpoint work/sft/final --benchmark vsibench \
   --manifest data/vsi.jsonl --output work/vsi
 ```
+
+To evaluate the published checkpoint, run `hf download bangpu/GeoRoute-Qwen3-VL-2B --local-dir work/pretrained` and use `--checkpoint work/pretrained`.
 
 For ReVSI, cache its manifest and set `--benchmark revsi`. Each evaluation writes raw responses, parsed answers and per-question scores to `predictions.jsonl`, and aggregate scores to `scores.json`. The strict column scores raw output strings; the extracted column scores the parsed answers. Use a fresh output directory for each run.
 
