@@ -1,0 +1,43 @@
+{
+  "model": "assets/Qwen3-VL-2B-Instruct",
+  "vggt_source": "assets/vggt",
+  "vggt_weights": "assets/VGGT-1B/model.pt",
+  "vggt_revision": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "architecture": {
+    "exits": [
+      5,
+      11,
+      17,
+      23
+    ],
+    "active_exits": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "blocks_per_exit": 2,
+    "bottleneck": 256,
+    "alpha_init": 0.0,
+    "residual_mode": "ungated_zero_up",
+    "transport_reduction": "segment_fp32_v1",
+    "placement": "pre",
+    "spatial_merge_size": 2,
+    "update_path": "branch"
+  },
+  "graph_cache": "work/graphs",
+  "graph": {
+    "side": 448,
+    "visibility_min": 0.5,
+    "confidence_min": 0.5,
+    "topk": 8,
+    "query_chunk": 128,
+    "duplicate_rule": "maximum",
+    "anchors": "all actual source frames",
+    "same_view_edges": false
+  },
+  "micro_batch": 2,
+  "total_batch": 64,
+  "learning_rate": 1e-05,
+  "seed": 3407
+}
