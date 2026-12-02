@@ -6,7 +6,7 @@ const anchors = [[-1.4,1.6,-1.1],[1.45,1.25,.65],[-.15,.7,1.55]];
 let show = true;
 function projection(view,[x,y,z]) {
   const a = view ? -.66 : .55, dx=x*Math.cos(a)-z*Math.sin(a), dz=x*Math.sin(a)+z*Math.cos(a);
-  return [(view?764:251)+dx*53,402+dz*24-y*60];
+  return [(view?764:251)+dx*53,285+dz*24-y*60];
 }
 function path(view,points,fill,stroke) {
   ctx.beginPath();
