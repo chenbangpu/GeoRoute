@@ -6,7 +6,7 @@
 |---|---|---|---:|
 | GeoRoute · Qwen3-VL-2B | VSI-Bench, 5,130 questions | 32 ordered images, letterboxed to 448 × 448 | **69.431** |
 
-The score is the task macro-average of the original final branch run under the independent-image evaluation protocol. The repository contains the method, its graph builder, a full-parameter SFT entry point and the VSI-Bench / ReVSI evaluators. [Project page source](docs/index.html)
+The score is the task macro-average of the original final branch run under the independent-image evaluation protocol. The repository contains the method, its graph builder, a full-parameter SFT entry point and the VSI-Bench / ReVSI evaluators. [Interactive project page](https://chenbangpu.github.io/GeoRoute/)
 
 ## Quickstart
 
