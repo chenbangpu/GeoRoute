@@ -1,10 +1,8 @@
 """Opt-in Trainer FSDP1/HSDP integration for the validated Torch 2.7 stack.
 
 No process group, CUDA context or environment variable is created on import.
-Legacy DDP/DeepSpeed and running snapshots remain untouched.
 """
 
-from contextlib import contextmanager
 import copy
 import json
 import os
@@ -65,36 +63,6 @@ def configuration(value):
             "Duplicate wrap classes or nonboolean activation_checkpointing"
         )
     return result
-
-
-def topology(settings, micro, global_batch=64, environ=None):
-    settings = configuration(settings)
-    env = os.environ if environ is None else environ
-    world = int(env.get("WORLD_SIZE", 1))
-    local_world = int(env.get("LOCAL_WORLD_SIZE", 1))
-    rank = int(env.get("RANK", 0))
-    local_rank = int(env.get("LOCAL_RANK", 0))
-    expected = settings["nodes"] * settings["processes_per_node"]
-    if world != expected or local_world != settings["processes_per_node"]:
-        raise ValueError("torchrun world/local-world do not match the FSDP topology")
-    if (
-        not 0 <= rank < world
-        or not 0 <= local_rank < local_world
-        or rank % local_world != local_rank
-    ):
-        raise ValueError("Expected homogeneous, contiguous node-local rank placement")
-    if type(micro) is not int or micro < 1 or global_batch % (world * micro):
-        raise ValueError("global_batch must be divisible by world*micro")
-    return dict(
-        world=world,
-        local_world=local_world,
-        nodes=settings["nodes"],
-        shard_size=local_world if settings["sharding"] == "hybrid_shard" else world,
-        replicas=settings["nodes"] if settings["sharding"] == "hybrid_shard" else 1,
-        micro=micro,
-        global_batch=global_batch,
-        ga=global_batch // (world * micro),
-    )
 
 
 def trainer_arguments(settings):
@@ -271,28 +239,6 @@ def restore_trainer_optimizer_and_scheduler(trainer, checkpoint):
             Path(checkpoint) / "scheduler.pt", map_location="cpu", weights_only=True
         )
     )
-
-
-def logical_name(name):
-    return ".".join(
-        p
-        for p in name.split(".")
-        if p not in ("_fsdp_wrapped_module", "_checkpoint_wrapped_module")
-    )
-
-
-@contextmanager
-def full_parameters(model):
-    """All ranks enter; callback-only probes, never per-microbatch gathering."""
-    from torch.distributed.fsdp import FullyShardedDataParallel as FSDP
-
-    if FSDP.fsdp_modules(model):
-        with FSDP.summon_full_params(
-            model, recurse=True, writeback=False, rank0_only=False
-        ):
-            yield
-    else:
-        yield
 
 
 def export_trainer_model(trainer, destination):

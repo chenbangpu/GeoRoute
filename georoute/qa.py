@@ -5,7 +5,7 @@ import torch
 
 def messages(row, instruction, answer=None):
     question = row["question"]
-    if row.get("choices"):
+    if row.get("choices") and not row.get("choices_in_question"):
         question += "\nOptions:\n" + "\n".join(
             f"{k}. {v}" for k, v in row["choices"].items()
         )
@@ -51,63 +51,3 @@ def completion_loss(model, inputs, reduction="token_mean"):
     else:
         raise ValueError(reduction)
     return loss, output
-
-
-import re
-
-
-def request_messages(row, instruction, answer=None):
-    """Only question/options/layout enter the request; never labels or metadata.
-
-    Explicit segments carry image *indices*, not paths or arbitrary chat roles.
-    Media order must exactly match image occurrence order in the rendered prompt.
-    """
-    if "prompt_segments" in row:
-        content = []
-        seen = []
-        for part in row["prompt_segments"]:
-            if part.get("type") == "image" and set(part) == {"type", "index"}:
-                seen.append(part["index"])
-                content.append({"type": "image"})
-            elif part.get("type") == "text" and set(part) == {"type", "text"}:
-                content.append({"type": "text", "text": part["text"]})
-            else:
-                raise ValueError("Invalid explicit prompt segment")
-        if seen != list(range(len(row["media"]))):
-            raise ValueError(
-                "Interleaved image occurrence order/count differs from media"
-            )
-    elif row.get("interleaved_image_refs"):
-        content = []
-        for part in re.split(r"(<image \d+>)", row["question"]):
-            if re.fullmatch(r"<image \d+>", part):
-                content.append({"type": "image"})
-            elif part:
-                content.append({"type": "text", "text": part})
-        if sum(p["type"] == "image" for p in content) != len(row["media"]):
-            raise ValueError("MMMU occurrence count mismatch")
-        if row.get("choices") and not row.get("choices_in_question"):
-            raise ValueError(
-                "Interleaved choices must be included in the verified prompt"
-            )
-    else:
-        question = row["question"]
-        if row.get("choices") and not row.get("choices_in_question"):
-            question += "\nOptions:\n" + "\n".join(
-                f"{k}. {v}" for k, v in row["choices"].items()
-            )
-        content = [{"type": "image"} for _ in row["media"]] + [
-            {"type": "text", "text": question}
-        ]
-    if instruction:
-        # For the untouched legacy layout keep precisely the original text node.
-        if "prompt_segments" not in row and not row.get("interleaved_image_refs"):
-            content[-1]["text"] += "\n" + instruction
-        else:
-            content.append({"type": "text", "text": "\n" + instruction})
-    result = [{"role": "user", "content": content}]
-    if answer is not None:
-        result.append(
-            {"role": "assistant", "content": [{"type": "text", "text": str(answer)}]}
-        )
-    return result

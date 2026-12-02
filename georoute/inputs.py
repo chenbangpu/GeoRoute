@@ -43,10 +43,8 @@ class RouteCollator:
     def __call__(self, rows):
         import torch
 
-        if self.training:
-            from .qa import messages
-        else:
-            from .qa import request_messages as messages
+        from .qa import messages
+
         images = []
         texts = []
         prefixes = []
@@ -130,7 +128,6 @@ class GraphCache:
         config,
         device,
         *,
-        cache_tracking_positions=False,
         read_roots=(),
         require_cache_hits=False,
     ):
@@ -142,7 +139,6 @@ class GraphCache:
         self.identity = identity
         self.config = dict(config)
         self.device = device
-        self.cache_tracking_positions = cache_tracking_positions
         # Read-only layers permit node-private writers without changing identity.
         self.read_roots = tuple(Path(p) for p in read_roots)
         # Storage policy is NOT graph semantics: changing a quota must not
@@ -174,7 +170,7 @@ class GraphCache:
         path = self.root / (key + ".pt")
         for candidate in (path, *(root / path.name for root in self.read_roots)):
             if candidate.exists():
-                saved = torch.load(candidate, map_location="cpu", weights_only=False)
+                saved = torch.load(candidate, map_location="cpu", weights_only=True)
                 if saved["contract"] != contract:
                     raise ValueError("Graph cache identity mismatch")
                 return RouteGraph(**saved["graph"]).validate()
