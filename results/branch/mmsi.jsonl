@@ -1,0 +1,1000 @@
+{"id":"mmsi::0","task":"Motion (Cam.)","response":"C","score":1.0}
+{"id":"mmsi::1","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::2","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::3","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::4","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::5","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::6","task":"Attribute (Meas.)","response":"B","score":0.0}
+{"id":"mmsi::7","task":"Attribute (Meas.)","response":"A","score":1.0}
+{"id":"mmsi::8","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::9","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::10","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::11","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::12","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::13","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::14","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::15","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::16","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::17","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::18","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::19","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::20","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::21","task":"Attribute (Appr.)","response":"A","score":1.0}
+{"id":"mmsi::22","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::23","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::24","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::25","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::26","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::27","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::28","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::29","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::30","task":"Motion (Cam.)","response":"A","score":1.0}
+{"id":"mmsi::31","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::32","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::33","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::34","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::35","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::36","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::37","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::38","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::39","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::40","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::41","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::42","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::43","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::44","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::45","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::46","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::47","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::48","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::49","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::50","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::51","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::52","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::53","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::54","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::55","task":"Attribute (Meas.)","response":"B","score":0.0}
+{"id":"mmsi::56","task":"Attribute (Meas.)","response":"A","score":1.0}
+{"id":"mmsi::57","task":"Attribute (Meas.)","response":"A","score":1.0}
+{"id":"mmsi::58","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::59","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::60","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::61","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::62","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::63","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::64","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::65","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::66","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::67","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::68","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::69","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::70","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::71","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::72","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::73","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::74","task":"MSR","response":"A","score":1.0}
+{"id":"mmsi::75","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::76","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::77","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::78","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::79","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::80","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::81","task":"Motion (Obj.)","response":"D","score":1.0}
+{"id":"mmsi::82","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::83","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::84","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::85","task":"Motion (Obj.)","response":"B","score":1.0}
+{"id":"mmsi::86","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::87","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":1.0}
+{"id":"mmsi::88","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::89","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":1.0}
+{"id":"mmsi::90","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":1.0}
+{"id":"mmsi::91","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::92","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::93","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::94","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::95","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::96","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":1.0}
+{"id":"mmsi::97","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::98","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::99","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::100","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::101","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::102","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::103","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::104","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::105","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::106","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::107","task":"Attribute (Appr.)","response":"B","score":1.0}
+{"id":"mmsi::108","task":"Attribute (Appr.)","response":"C","score":1.0}
+{"id":"mmsi::109","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::110","task":"Attribute (Appr.)","response":"B","score":1.0}
+{"id":"mmsi::111","task":"Attribute (Appr.)","response":"A","score":0.0}
+{"id":"mmsi::112","task":"Attribute (Appr.)","response":"A","score":0.0}
+{"id":"mmsi::113","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::114","task":"Attribute (Appr.)","response":"A","score":0.0}
+{"id":"mmsi::115","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::116","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::117","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::118","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::119","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::120","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::121","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::122","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::123","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::124","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::125","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::126","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::127","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::128","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::129","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::130","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::131","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::132","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::133","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::134","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::135","task":"MSR","response":"A","score":1.0}
+{"id":"mmsi::136","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::137","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::138","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::139","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::140","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::141","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::142","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::143","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::144","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::145","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::146","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::147","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::148","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::149","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::150","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::151","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::152","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::153","task":"Attribute (Meas.)","response":"D","score":1.0}
+{"id":"mmsi::154","task":"Attribute (Meas.)","response":"D","score":1.0}
+{"id":"mmsi::155","task":"Attribute (Meas.)","response":"C","score":1.0}
+{"id":"mmsi::156","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::157","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::158","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::159","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::160","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::161","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::162","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::163","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::164","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::165","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::166","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::167","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::168","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::169","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::170","task":"Motion (Cam.)","response":"B","score":1.0}
+{"id":"mmsi::171","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::172","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::173","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":1.0}
+{"id":"mmsi::174","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::175","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::176","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::177","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::178","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::179","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::180","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::181","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::182","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":1.0}
+{"id":"mmsi::183","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::184","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::185","task":"MSR","response":"A","score":1.0}
+{"id":"mmsi::186","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::187","task":"MSR","response":"B","score":1.0}
+{"id":"mmsi::188","task":"MSR","response":"A","score":1.0}
+{"id":"mmsi::189","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::190","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::191","task":"MSR","response":"B","score":1.0}
+{"id":"mmsi::192","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::193","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::194","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::195","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::196","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::197","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::198","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::199","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::200","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::201","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::202","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::203","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::204","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::205","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::206","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::207","task":"Attribute (Meas.)","response":"B","score":1.0}
+{"id":"mmsi::208","task":"Attribute (Meas.)","response":"D","score":0.0}
+{"id":"mmsi::209","task":"Attribute (Meas.)","response":"D","score":1.0}
+{"id":"mmsi::210","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::211","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::212","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::213","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::214","task":"Attribute (Appr.)","response":"C","score":1.0}
+{"id":"mmsi::215","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::216","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::217","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::218","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::219","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::220","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::221","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::222","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::223","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::224","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::225","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::226","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::227","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::228","task":"MSR","response":"A","score":1.0}
+{"id":"mmsi::229","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::230","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::231","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::232","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::233","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::234","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::235","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::236","task":"Attribute (Appr.)","response":"D","score":1.0}
+{"id":"mmsi::237","task":"Attribute (Appr.)","response":"A","score":0.0}
+{"id":"mmsi::238","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::239","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::240","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::241","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::242","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::243","task":"Motion (Cam.)","response":"A","score":1.0}
+{"id":"mmsi::244","task":"Motion (Cam.)","response":"A","score":1.0}
+{"id":"mmsi::245","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::246","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::247","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::248","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::249","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::250","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::251","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::252","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::253","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::254","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::255","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::256","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::257","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":1.0}
+{"id":"mmsi::258","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::259","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::260","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::261","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::262","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::263","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::264","task":"MSR","response":"B","score":1.0}
+{"id":"mmsi::265","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::266","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::267","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::268","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::269","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::270","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::271","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::272","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::273","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::274","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::275","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::276","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::277","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::278","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::279","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::280","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::281","task":"Attribute (Meas.)","response":"B","score":0.0}
+{"id":"mmsi::282","task":"Attribute (Meas.)","response":"B","score":0.0}
+{"id":"mmsi::283","task":"Attribute (Meas.)","response":"A","score":0.0}
+{"id":"mmsi::284","task":"Attribute (Meas.)","response":"C","score":1.0}
+{"id":"mmsi::285","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::286","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::287","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::288","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::289","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::290","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::291","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::292","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::293","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::294","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::295","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::296","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::297","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::298","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::299","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::300","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::301","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::302","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::303","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::304","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::305","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::306","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::307","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::308","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::309","task":"Attribute (Meas.)","response":"D","score":0.0}
+{"id":"mmsi::310","task":"Attribute (Meas.)","response":"A","score":1.0}
+{"id":"mmsi::311","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::312","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::313","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::314","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::315","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::316","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::317","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::318","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::319","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::320","task":"Motion (Cam.)","response":"A","score":1.0}
+{"id":"mmsi::321","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::322","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::323","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":1.0}
+{"id":"mmsi::324","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::325","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::326","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::327","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::328","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::329","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::330","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::331","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::332","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::333","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::334","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::335","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::336","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::337","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::338","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::339","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::340","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::341","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::342","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::343","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::344","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::345","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::346","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::347","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::348","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::349","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::350","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::351","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":1.0}
+{"id":"mmsi::352","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::353","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::354","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::355","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::356","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::357","task":"MSR","response":"A","score":1.0}
+{"id":"mmsi::358","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::359","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::360","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::361","task":"Motion (Cam.)","response":"A","score":1.0}
+{"id":"mmsi::362","task":"Motion (Cam.)","response":"C","score":1.0}
+{"id":"mmsi::363","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::364","task":"Motion (Cam.)","response":"A","score":0.0}
+{"id":"mmsi::365","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::366","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::367","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::368","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::369","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::370","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::371","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::372","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::373","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::374","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::375","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::376","task":"Motion (Obj.)","response":"A","score":1.0}
+{"id":"mmsi::377","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::378","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::379","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::380","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::381","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::382","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::383","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::384","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::385","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::386","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::387","task":"Attribute (Meas.)","response":"D","score":0.0}
+{"id":"mmsi::388","task":"Attribute (Meas.)","response":"A","score":1.0}
+{"id":"mmsi::389","task":"Attribute (Meas.)","response":"C","score":1.0}
+{"id":"mmsi::390","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::391","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::392","task":"Positional Relationship (Cam.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::393","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::394","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::395","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::396","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::397","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::398","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::399","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::400","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::401","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::402","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::403","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::404","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::405","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::406","task":"Positional Relationship (Cam.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::407","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::408","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::409","task":"Positional Relationship (Cam.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::410","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::411","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::412","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::413","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::414","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::415","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::416","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::417","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::418","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::419","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::420","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::421","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::422","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::423","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::424","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":1.0}
+{"id":"mmsi::425","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":1.0}
+{"id":"mmsi::426","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::427","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":1.0}
+{"id":"mmsi::428","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::429","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::430","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::431","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::432","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::433","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::434","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::435","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::436","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::437","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::438","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::439","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::440","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::441","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::442","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::443","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::444","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::445","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::446","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::447","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::448","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::449","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::450","task":"Attribute (Meas.)","response":"B","score":0.0}
+{"id":"mmsi::451","task":"Attribute (Meas.)","response":"A","score":0.0}
+{"id":"mmsi::452","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::453","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::454","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::455","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::456","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::457","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::458","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::459","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::460","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::461","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::462","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::463","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::464","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::465","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::466","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::467","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::468","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::469","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::470","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::471","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::472","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::473","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::474","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::475","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::476","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::477","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::478","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::479","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::480","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::481","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::482","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::483","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::484","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::485","task":"Attribute (Appr.)","response":"B","score":1.0}
+{"id":"mmsi::486","task":"Attribute (Appr.)","response":"D","score":1.0}
+{"id":"mmsi::487","task":"Attribute (Appr.)","response":"A","score":0.0}
+{"id":"mmsi::488","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::489","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::490","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::491","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::492","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::493","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::494","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::495","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":1.0}
+{"id":"mmsi::496","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::497","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::498","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::499","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::500","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::501","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::502","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::503","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::504","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::505","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::506","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::507","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::508","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::509","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::510","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::511","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::512","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::513","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::514","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::515","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::516","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::517","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::518","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::519","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::520","task":"Positional Relationship (Cam.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::521","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::522","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::523","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::524","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::525","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::526","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::527","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::528","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::529","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":1.0}
+{"id":"mmsi::530","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::531","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":1.0}
+{"id":"mmsi::532","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":1.0}
+{"id":"mmsi::533","task":"Attribute (Appr.)","response":"D","score":1.0}
+{"id":"mmsi::534","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::535","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::536","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::537","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::538","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::539","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::540","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::541","task":"Motion (Cam.)","response":"B","score":1.0}
+{"id":"mmsi::542","task":"Motion (Cam.)","response":"A","score":0.0}
+{"id":"mmsi::543","task":"Motion (Cam.)","response":"D","score":1.0}
+{"id":"mmsi::544","task":"Motion (Cam.)","response":"C","score":1.0}
+{"id":"mmsi::545","task":"Motion (Cam.)","response":"A","score":1.0}
+{"id":"mmsi::546","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::547","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::548","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::549","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::550","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::551","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::552","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::553","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::554","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::555","task":"Motion (Obj.)","response":"D","score":1.0}
+{"id":"mmsi::556","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::557","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::558","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::559","task":"Motion (Obj.)","response":"A","score":1.0}
+{"id":"mmsi::560","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::561","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::562","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::563","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::564","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::565","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::566","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::567","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::568","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::569","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::570","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::571","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::572","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::573","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::574","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::575","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::576","task":"Attribute (Meas.)","response":"B","score":0.0}
+{"id":"mmsi::577","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::578","task":"Attribute (Meas.)","response":"A","score":0.0}
+{"id":"mmsi::579","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::580","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::581","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::582","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::583","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::584","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::585","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::586","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::587","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::588","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::589","task":"Positional Relationship (Cam.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::590","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::591","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::592","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::593","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::594","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::595","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::596","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::597","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::598","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::599","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::600","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::601","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::602","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::603","task":"MSR","response":"B","score":1.0}
+{"id":"mmsi::604","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::605","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::606","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::607","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::608","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::609","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::610","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::611","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::612","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::613","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::614","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::615","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::616","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::617","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::618","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::619","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::620","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::621","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::622","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::623","task":"Attribute (Meas.)","response":"B","score":0.0}
+{"id":"mmsi::624","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::625","task":"Attribute (Meas.)","response":"D","score":0.0}
+{"id":"mmsi::626","task":"Motion (Obj.)","response":"A","score":0.0}
+{"id":"mmsi::627","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::628","task":"Motion (Obj.)","response":"A","score":1.0}
+{"id":"mmsi::629","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::630","task":"Motion (Cam.)","response":"A","score":0.0}
+{"id":"mmsi::631","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::632","task":"Attribute (Appr.)","response":"C","score":1.0}
+{"id":"mmsi::633","task":"Attribute (Appr.)","response":"A","score":0.0}
+{"id":"mmsi::634","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::635","task":"Attribute (Appr.)","response":"D","score":1.0}
+{"id":"mmsi::636","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::637","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::638","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::639","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::640","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::641","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::642","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::643","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::644","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::645","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::646","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::647","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::648","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::649","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::650","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::651","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::652","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::653","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::654","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::655","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::656","task":"Attribute (Meas.)","response":"C","score":1.0}
+{"id":"mmsi::657","task":"Attribute (Meas.)","response":"B","score":0.0}
+{"id":"mmsi::658","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::659","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::660","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::661","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::662","task":"Attribute (Appr.)","response":"B","score":0.0}
+{"id":"mmsi::663","task":"Attribute (Appr.)","response":"D","score":1.0}
+{"id":"mmsi::664","task":"Attribute (Appr.)","response":"A","score":1.0}
+{"id":"mmsi::665","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::666","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::667","task":"Motion (Obj.)","response":"C","score":1.0}
+{"id":"mmsi::668","task":"Motion (Obj.)","response":"D","score":1.0}
+{"id":"mmsi::669","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::670","task":"Motion (Obj.)","response":"B","score":1.0}
+{"id":"mmsi::671","task":"Motion (Cam.)","response":"A","score":0.0}
+{"id":"mmsi::672","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::673","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::674","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::675","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":1.0}
+{"id":"mmsi::676","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::677","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::678","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::679","task":"Motion (Cam.)","response":"B","score":1.0}
+{"id":"mmsi::680","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::681","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::682","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::683","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::684","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::685","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::686","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::687","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::688","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::689","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::690","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::691","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::692","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::693","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::694","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::695","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::696","task":"MSR","response":"B","score":1.0}
+{"id":"mmsi::697","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::698","task":"MSR","response":"B","score":1.0}
+{"id":"mmsi::699","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::700","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::701","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::702","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::703","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::704","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::705","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::706","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::707","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":1.0}
+{"id":"mmsi::708","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::709","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::710","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::711","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":1.0}
+{"id":"mmsi::712","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::713","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::714","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::715","task":"Attribute (Meas.)","response":"B","score":1.0}
+{"id":"mmsi::716","task":"Attribute (Meas.)","response":"A","score":0.0}
+{"id":"mmsi::717","task":"Attribute (Meas.)","response":"A","score":1.0}
+{"id":"mmsi::718","task":"Attribute (Meas.)","response":"C","score":1.0}
+{"id":"mmsi::719","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::720","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::721","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::722","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::723","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::724","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::725","task":"Motion (Obj.)","response":"C","score":1.0}
+{"id":"mmsi::726","task":"Motion (Obj.)","response":"A","score":1.0}
+{"id":"mmsi::727","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::728","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::729","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::730","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::731","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":1.0}
+{"id":"mmsi::732","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::733","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::734","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::735","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::736","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::737","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::738","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::739","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::740","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::741","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::742","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::743","task":"Attribute (Meas.)","response":"A","score":0.0}
+{"id":"mmsi::744","task":"Attribute (Meas.)","response":"A","score":1.0}
+{"id":"mmsi::745","task":"Attribute (Meas.)","response":"A","score":0.0}
+{"id":"mmsi::746","task":"Attribute (Meas.)","response":"B","score":0.0}
+{"id":"mmsi::747","task":"Attribute (Meas.)","response":"B","score":1.0}
+{"id":"mmsi::748","task":"Attribute (Meas.)","response":"D","score":1.0}
+{"id":"mmsi::749","task":"Attribute (Meas.)","response":"C","score":1.0}
+{"id":"mmsi::750","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::751","task":"Attribute (Meas.)","response":"B","score":1.0}
+{"id":"mmsi::752","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::753","task":"Attribute (Meas.)","response":"C","score":1.0}
+{"id":"mmsi::754","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::755","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::756","task":"Attribute (Meas.)","response":"D","score":1.0}
+{"id":"mmsi::757","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::758","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::759","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::760","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::761","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::762","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::763","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::764","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::765","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::766","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::767","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::768","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::769","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::770","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::771","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::772","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::773","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::774","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::775","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::776","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::777","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::778","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::779","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::780","task":"Attribute (Meas.)","response":"A","score":1.0}
+{"id":"mmsi::781","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::782","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::783","task":"Attribute (Meas.)","response":"D","score":0.0}
+{"id":"mmsi::784","task":"Positional Relationship (Cam.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::785","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::786","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::787","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::788","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::789","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::790","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::791","task":"Positional Relationship (Cam.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::792","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::793","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::794","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::795","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::796","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::797","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::798","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::799","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::800","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::801","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::802","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::803","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::804","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::805","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::806","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::807","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::808","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::809","task":"Attribute (Meas.)","response":"A","score":0.0}
+{"id":"mmsi::810","task":"Attribute (Meas.)","response":"A","score":0.0}
+{"id":"mmsi::811","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::812","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::813","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::814","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::815","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::816","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::817","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::818","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::819","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::820","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::821","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::822","task":"Motion (Cam.)","response":"A","score":0.0}
+{"id":"mmsi::823","task":"Attribute (Appr.)","response":"A","score":0.0}
+{"id":"mmsi::824","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::825","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::826","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::827","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::828","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::829","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::830","task":"Positional Relationship (Cam.–Cam.)","response":"D","score":0.0}
+{"id":"mmsi::831","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::832","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::833","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::834","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::835","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::836","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::837","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::838","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::839","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::840","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::841","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::842","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::843","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":1.0}
+{"id":"mmsi::844","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::845","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::846","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::847","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::848","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::849","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::850","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::851","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::852","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":1.0}
+{"id":"mmsi::853","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::854","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::855","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::856","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::857","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::858","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::859","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::860","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::861","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::862","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::863","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::864","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::865","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::866","task":"Positional Relationship (Cam.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::867","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::868","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::869","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::870","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::871","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::872","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::873","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":1.0}
+{"id":"mmsi::874","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::875","task":"Attribute (Meas.)","response":"D","score":0.0}
+{"id":"mmsi::876","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::877","task":"Attribute (Meas.)","response":"A","score":0.0}
+{"id":"mmsi::878","task":"Attribute (Meas.)","response":"B","score":0.0}
+{"id":"mmsi::879","task":"Motion (Obj.)","response":"D","score":1.0}
+{"id":"mmsi::880","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::881","task":"Motion (Obj.)","response":"B","score":1.0}
+{"id":"mmsi::882","task":"Motion (Cam.)","response":"A","score":1.0}
+{"id":"mmsi::883","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::884","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::885","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::886","task":"Attribute (Appr.)","response":"D","score":1.0}
+{"id":"mmsi::887","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::888","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::889","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::890","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::891","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::892","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::893","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::894","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::895","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::896","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::897","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::898","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::899","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::900","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::901","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::902","task":"Positional Relationship (Reg.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::903","task":"Attribute (Meas.)","response":"D","score":0.0}
+{"id":"mmsi::904","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::905","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::906","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::907","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::908","task":"Attribute (Appr.)","response":"C","score":1.0}
+{"id":"mmsi::909","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::910","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::911","task":"Motion (Obj.)","response":"B","score":1.0}
+{"id":"mmsi::912","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::913","task":"Motion (Cam.)","response":"A","score":0.0}
+{"id":"mmsi::914","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::915","task":"Motion (Cam.)","response":"B","score":0.0}
+{"id":"mmsi::916","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::917","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::918","task":"Positional Relationship (Obj.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::919","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::920","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::921","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::922","task":"Positional Relationship (Obj.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::923","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::924","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::925","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}
+{"id":"mmsi::926","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::927","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::928","task":"Positional Relationship (Cam.–Cam.)","response":"B","score":0.0}
+{"id":"mmsi::929","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":0.0}
+{"id":"mmsi::930","task":"Positional Relationship (Cam.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::931","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::932","task":"Positional Relationship (Cam.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::933","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::934","task":"Positional Relationship (Cam.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::935","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::936","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::937","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::938","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::939","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::940","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::941","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::942","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::943","task":"Positional Relationship (Reg.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::944","task":"Positional Relationship (Reg.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::945","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::946","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::947","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::948","task":"Positional Relationship (Cam.–Obj.)","response":"D","score":0.0}
+{"id":"mmsi::949","task":"Positional Relationship (Cam.–Obj.)","response":"A","score":0.0}
+{"id":"mmsi::950","task":"Positional Relationship (Cam.–Obj.)","response":"C","score":0.0}
+{"id":"mmsi::951","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::952","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::953","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::954","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":0.0}
+{"id":"mmsi::955","task":"Positional Relationship (Obj.–Reg.)","response":"A","score":0.0}
+{"id":"mmsi::956","task":"Attribute (Meas.)","response":"C","score":1.0}
+{"id":"mmsi::957","task":"Attribute (Meas.)","response":"A","score":0.0}
+{"id":"mmsi::958","task":"Attribute (Meas.)","response":"C","score":0.0}
+{"id":"mmsi::959","task":"Motion (Obj.)","response":"B","score":1.0}
+{"id":"mmsi::960","task":"Motion (Obj.)","response":"B","score":0.0}
+{"id":"mmsi::961","task":"Motion (Obj.)","response":"C","score":1.0}
+{"id":"mmsi::962","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::963","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::964","task":"Motion (Cam.)","response":"D","score":1.0}
+{"id":"mmsi::965","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::966","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::967","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::968","task":"Attribute (Appr.)","response":"C","score":0.0}
+{"id":"mmsi::969","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::970","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::971","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::972","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::973","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::974","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::975","task":"MSR","response":"C","score":0.0}
+{"id":"mmsi::976","task":"MSR","response":"C","score":1.0}
+{"id":"mmsi::977","task":"MSR","response":"A","score":0.0}
+{"id":"mmsi::978","task":"MSR","response":"B","score":0.0}
+{"id":"mmsi::979","task":"MSR","response":"A","score":1.0}
+{"id":"mmsi::980","task":"MSR","response":"D","score":0.0}
+{"id":"mmsi::981","task":"MSR","response":"D","score":1.0}
+{"id":"mmsi::982","task":"Positional Relationship (Obj.–Obj.)","response":"B","score":0.0}
+{"id":"mmsi::983","task":"Positional Relationship (Obj.–Obj.)","response":"D","score":1.0}
+{"id":"mmsi::984","task":"Positional Relationship (Reg.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::985","task":"Positional Relationship (Obj.–Reg.)","response":"B","score":0.0}
+{"id":"mmsi::986","task":"Positional Relationship (Obj.–Reg.)","response":"C","score":1.0}
+{"id":"mmsi::987","task":"Positional Relationship (Obj.–Reg.)","response":"D","score":0.0}
+{"id":"mmsi::988","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::989","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::990","task":"Attribute (Appr.)","response":"D","score":0.0}
+{"id":"mmsi::991","task":"Motion (Obj.)","response":"D","score":0.0}
+{"id":"mmsi::992","task":"Motion (Obj.)","response":"C","score":0.0}
+{"id":"mmsi::993","task":"Motion (Cam.)","response":"C","score":0.0}
+{"id":"mmsi::994","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::995","task":"Motion (Cam.)","response":"D","score":0.0}
+{"id":"mmsi::996","task":"Motion (Cam.)","response":"A","score":0.0}
+{"id":"mmsi::997","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":1.0}
+{"id":"mmsi::998","task":"Positional Relationship (Cam.–Cam.)","response":"C","score":1.0}
+{"id":"mmsi::999","task":"Positional Relationship (Cam.–Cam.)","response":"A","score":0.0}

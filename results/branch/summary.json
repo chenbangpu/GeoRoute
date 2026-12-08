@@ -1,0 +1,118 @@
+{
+  "vsibench": {
+    "questions": 5130,
+    "score_percent": 69.43090440406147,
+    "display_percent": 69.4,
+    "task_scores_percent": {
+      "object_counting": 71.59292035398231,
+      "object_size_estimation": 76.70514165792235,
+      "room_size_estimation": 71.80555555555556,
+      "object_abs_distance": 51.89448441247002,
+      "object_rel_direction": 78.43785314741525,
+      "object_rel_distance": 70.28169014084507,
+      "obj_appearance_order": 85.76051779935275,
+      "route_planning": 48.96907216494845
+    }
+  },
+  "revsi": {
+    "questions": 6158,
+    "score_percent": 48.48855057132515,
+    "display_percent": 48.5,
+    "task_scores_percent": {
+      "object_counting": 34.64719448823495,
+      "object_size_estimation": 65.3393665158371,
+      "object_abs_distance": 59.36507936507937,
+      "object_rel_distance": 41.383219954648524,
+      "object_rel_direction": 43.01017619686075,
+      "route_planning": 46.89922480620155,
+      "room_size_estimation": 48.775592672413794
+    }
+  },
+  "vsti": {
+    "questions": 5292,
+    "score_percent": 69.97180815348173,
+    "display_percent": 70.0,
+    "task_scores_percent": {
+      "camera_obj_rel_dist": 87.9650459554158,
+      "camera_movement_direction": 68.78422782037241,
+      "camera_obj_abs_dist": 69.77900552486189,
+      "obj_obj_relative_pos": 91.08586350757491,
+      "camera_displacement": 32.244897959183675
+    }
+  },
+  "mmsi": {
+    "questions": 1000,
+    "score_percent": 26.900000000000002,
+    "display_percent": 26.9,
+    "task_scores_percent": {
+      "Motion (Cam.)": 20.27027027027027,
+      "Positional Relationship (Cam.\u2013Obj.)": 40.69767441860465,
+      "Attribute (Meas.)": 39.0625,
+      "Positional Relationship (Reg.\u2013Reg.)": 24.691358024691358,
+      "MSR": 20.2020202020202,
+      "Motion (Obj.)": 21.052631578947366,
+      "Positional Relationship (Cam.\u2013Cam.)": 32.25806451612903,
+      "Positional Relationship (Cam.\u2013Reg.)": 24.096385542168676,
+      "Attribute (Appr.)": 22.727272727272727,
+      "Positional Relationship (Obj.\u2013Reg.)": 23.52941176470588,
+      "Positional Relationship (Obj.\u2013Obj.)": 35.1063829787234
+    }
+  },
+  "mindcube_tiny": {
+    "questions": 1050,
+    "score_percent": 70.28571428571428,
+    "display_percent": 70.3,
+    "task_scores_percent": {
+      "perpendicular|O-O|meanwhile|self": 85.71428571428571,
+      "perpendicular|P-O|sequence|self": 100.0,
+      "perpendicular|P-P|meanwhile|self": 50.887573964497044,
+      "perpendicular|P-O|meanwhile|self": 83.11688311688312,
+      "perpendicular|PO|meanwhile|level2": 75.0,
+      "perpendicular|OO|meanwhile|level2": 44.44444444444444,
+      "perpendicular|PO|meanwhile|level1": 100.0,
+      "perpendicular|PO|rotation|self": 54.50000000000001,
+      "linear|O-O|meanwhile|self": 83.82352941176471,
+      "linear|P-P|meanwhile|self": 41.904761904761905,
+      "linear|P-O|meanwhile|level2": 33.33333333333333
+    }
+  },
+  "viewspatial": {
+    "questions": 5712,
+    "score_percent": 41.07142857142857,
+    "display_percent": 41.1,
+    "task_scores_percent": {
+      "Camera perspective - Relative Direction": 57.92442188381275,
+      "Camera perspective - Object View Orientation": 11.947791164658634,
+      "Person perspective - Object View Orientation": 32.028112449799195,
+      "Person perspective - Relative Direction": 32.66033254156769,
+      "Person perspective - Scene Simulation Relative Direction": 54.84162895927602
+    }
+  },
+  "sparbench": {
+    "questions": 7211,
+    "score_percent": 66.49594325909473,
+    "display_percent": 66.5,
+    "task_scores_percent": {
+      "depth_prediction_oc": 82.52777777777777,
+      "depth_prediction_oo": 21.63978494623656,
+      "distance_prediction_oc": 80.38167938931298,
+      "distance_prediction_oo": 65.0413223140496,
+      "distance_infer_center_oo": 89.11764705882354,
+      "obj_spatial_relation_oo": 82.6923076923077,
+      "spatial_imagination_oc": 66.39784946236558,
+      "spatial_imagination_oo": 58.609271523178805,
+      "view_change_infer": 24.105,
+      "depth_prediction_oc_mv": 78.46875,
+      "depth_prediction_oo_mv": 15.403225806451612,
+      "distance_prediction_oo_mv": 57.003367003367,
+      "distance_prediction_oc_mv": 80.4931506849315,
+      "position_matching": 77.60814249363868,
+      "camera_motion_infer": 58.25,
+      "distance_infer_center_oo_mv": 79.46428571428571,
+      "obj_spatial_relation_oc_mv": 86.25,
+      "obj_spatial_relation_oo_mv": 83.10249307479224,
+      "spatial_imagination_oc_mv": 67.73255813953489,
+      "spatial_imagination_oo_mv": 75.63025210084034
+    }
+  }
+}
