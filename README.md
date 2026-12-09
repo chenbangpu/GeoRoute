@@ -8,6 +8,8 @@
 
 The score is the task macro-average of the original final branch run under the independent-image evaluation protocol. The repository contains the method, its graph builder, a full-parameter SFT entry point and the VSI-Bench / ReVSI evaluators. [Final weights](https://huggingface.co/bangpu/GeoRoute-Qwen3-VL-2B) · [Interactive project page](https://chenbangpu.github.io/GeoRoute/)
 
+[Training and validation sample manifest, counts and dataset links](data/README.md)
+
 ## Quickstart
 
 ### 1. Install and fetch the two starting models
