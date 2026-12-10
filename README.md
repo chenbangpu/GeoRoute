@@ -1,80 +1,114 @@
 # GeoRoute
+### Geometry Routes Visual Semantics for Spatial Reasoning · AAAI 2027
 
-**Sparse cross-view feature routing for Qwen3-VL.** GeoRoute uses a frozen VGGT to connect patches that track the same point across images. At four visual readouts, two lightweight transport blocks gather Qwen features from corresponding patches before the DeepStack or final merger. The original vision states continue through the backbone. All Qwen and routing parameters are optimized on spatial question answering.
+Bangpu Chen, Xu Li, Tianyou Li, Qi Lei, Zhihao Mao
 
-| Model | Benchmark | Input | Score |
-|---|---|---|---:|
-| GeoRoute · Qwen3-VL-2B | VSI-Bench, 5,130 questions | 32 ordered images, letterboxed to 448 × 448 | **69.431** |
+[Paper (PDF)](https://chenbangpu.github.io/GeoRoute/GeoRoute.pdf) · [Project page](https://chenbangpu.github.io/GeoRoute/) · [Model weights](https://huggingface.co/bangpu/GeoRoute-Qwen3-VL-2B) · [Training splits](data/README.md) · [Predictions](results/branch/README.md)
 
-The score is the task macro-average of the original final branch run under the independent-image evaluation protocol. The repository contains the method, its graph builder, a full-parameter SFT entry point and the VSI-Bench / ReVSI evaluators. [Final weights](https://huggingface.co/bangpu/GeoRoute-Qwen3-VL-2B) · [Interactive project page](https://chenbangpu.github.io/GeoRoute/)
+![GeoRoute architecture: VGGT supplies the graph and Qwen visual features carry the messages at four mergers.](docs/figures/architecture.png)
 
-[Training and validation sample manifest, counts and dataset links](data/README.md)
+GeoRoute uses cross-view point tracks to decide which visual patches can exchange evidence. A frozen VGGT builds a directed graph. At each Qwen3-VL visual readout, two independently learned Sparse Transport Blocks aggregate native visual features along its edges. Three DeepStack mergers and the final visual merger receive the updates. The main vision stream continues to the next layer on its original path.
+
+| Model | VSI-Bench | ReVSI | VSTI | MMSI | MindCube | ViewSpatial | SPAR | Six-benchmark avg.¹ |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| GeoRoute-2B | **69.4** | 48.5 | 70.0 | 26.9 | 70.3 | 41.1 | 66.5 | **53.9** |
+
+¹ Equal weight across the six columns from ReVSI through SPAR. The released run scores 69.431 on the full 5,130-question VSI-Bench. [All comparison rows, ablations and examples](https://chenbangpu.github.io/GeoRoute/#benchmarks).
 
 ## Quickstart
 
-### 1. Install and fetch the two starting models
+The following commands reproduce the **evaluation pipeline for the released checkpoint**. Run them from the cloned repository on Linux with Python 3.12, an NVIDIA GPU with BF16 support and enough disk for the three benchmark archives, decoded frames and cached graphs.
 
-Use Python 3.12, Linux and a BF16-capable CUDA GPU. Install the CUDA build of PyTorch 2.7.1 and torchvision 0.22.1 suitable for your driver, then run:
+### 1. Install the environment
 
 ```bash
 git clone https://github.com/chenbangpu/GeoRoute.git
 cd GeoRoute
-python -m venv --system-site-packages .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+# CUDA 12.6 example; choose the PyTorch 2.7.1 wheel compatible with your driver.
+python -m pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu126
+python -m pip install -r requirements.txt pyarrow==18.1.0 opencv-python-headless==4.11.0.86
+python -c 'import torch; assert torch.cuda.is_available() and torch.cuda.is_bf16_supported()'
+```
+
+### 2. Fetch the checkpoint and geometry teacher
+
+```bash
 mkdir -p assets
 git clone https://github.com/facebookresearch/vggt.git assets/vggt
 git -C assets/vggt checkout a288dd0f14786c93483e45524328726ab7b1b4ce
-hf download Qwen/Qwen3-VL-2B-Instruct --local-dir assets/Qwen3-VL-2B-Instruct
 hf download facebook/VGGT-1B model.pt --local-dir assets/VGGT-1B
+hf download bangpu/GeoRoute-Qwen3-VL-2B --local-dir work/pretrained
 ```
 
-Paths and graph settings live in [config.json](config.json). The Qwen download initializes SFT. The VGGT download supplies tracks. To evaluate trained GeoRoute weights, pass a final directory exported by the training command below.
+The released checkpoint includes the trained Qwen parameters, routing blocks and processor. VGGT supplies the graph. Keep its path stable between caching and evaluation.
 
-### 2. Prepare frames and cache graphs
-
-Supply one JSON object per line. A training example looks like this:
-
-```json
-{"id":"room-01-q1","media":["frames/01.jpg","frames/02.jpg"],"question":"Which chair is closer to the window?","choices":{"A":"Red chair","B":"Blue chair"},"answer":"B"}
-```
-
-Use 1–32 RGB images in temporal order and paths resolvable from the repository root. Training requires an answer. For benchmark rows, supply the official question, choices, instructions, ground truth and original `question_type`. For a full VSI comparison use the same 32 ordered frames per item and all 5,130 question IDs. The original spatial QA mixture and decoded benchmark media are separately supplied inputs.
+### 3. Download VSI-Bench and prepare frames
 
 ```bash
-python run.py cache --manifest data/train.jsonl
-python run.py cache --manifest data/vsi.jsonl
+hf download nyu-visionx/VSI-Bench --repo-type dataset \
+  --revision bdcadb3fea447621a828a24911801faba3587c12 \
+  --include '*.zip' 'test_debiased.parquet' 'test_pruned.parquet' --local-dir assets/vsi
+python scripts/prepare_vsibench.py --dataset assets/vsi --output work/vsi-data
 ```
 
-On multiple GPUs, replace `python` with `torchrun --standalone --nproc-per-node=4` for cache construction. Each ordered media group is built once and reused across questions. Cache lookup includes absolute frame paths, file metadata, teacher identity and graph settings. Rebuild after relocating inputs. The default cache writer reserves 100 GiB of free disk; set `graph.cache_min_free_bytes` and `graph.cache_max_bytes` for your storage.
+The script joins both annotation files, samples up to 32 evenly spaced frames including the endpoints of each video, and writes PNG frames and `work/vsi-data/manifest.jsonl`. Expect **5,130 questions across 288 scenes**. For a first run, append `--scene scene0565_00` and use a separate output directory throughout. A single-scene score is a pipeline check.
 
-### 3. Fine-tune
+### 4. Build the graphs, evaluate and check the score
 
 ```bash
-torchrun --standalone --nproc-per-node=4 run.py train \
-  --manifest data/train.jsonl --output work/sft
+python run.py cache --manifest work/vsi-data/manifest.jsonl
+python run.py eval --checkpoint work/pretrained --benchmark vsibench \
+  --manifest work/vsi-data/manifest.jsonl --output work/vsi-eval
+python -c 'import json; s=json.load(open("work/vsi-eval/scores.json")); print(s["count"], s["extracted"]["overall_score"])'
 ```
 
-One epoch, effective batch 64, microbatch 2 per GPU, sample-mean completion loss, AdamW, learning rate 1e-5, cosine decay and 3% warmup. With four ranks the default accumulates eight microbatches. The launcher selects full sharding on one multi-GPU node and hybrid sharding across nodes. Multi-node runs need a shared cache and output directory. To resume with the same configuration and rank layout, repeat the command with `--resume`. Periodic checkpoints retain optimizer state. The final inference export, including the processor, is written to `work/sft/final`.
+Compare the **extracted** task macro-average against 69.431 and inspect `predictions.jsonl` by question ID. Use a fresh evaluation output directory. Graphs are cached per ordered frame set and reused across its questions. To distribute the cache stage across four GPUs, replace `python run.py cache` with `torchrun --standalone --nproc-per-node=4 run.py cache`. Evaluation above is single-process. The cache writer reserves 100 GiB of free space by default; size limits are configurable in [config.json](config.json).
 
-### 4. Evaluate
+To inspect what the tracker supplied, render a sample of cached edges on the actual letterboxed images. Run this module from the repository root after cache construction:
 
 ```bash
-python run.py eval --checkpoint work/sft/final --benchmark vsibench \
-  --manifest data/vsi.jsonl --output work/vsi
+python -m scripts.draw_graph --manifest work/vsi-data/manifest.jsonl --id 5098 --output work/graph-5098.png
 ```
 
-To evaluate the published checkpoint, run `hf download bangpu/GeoRoute-Qwen3-VL-2B --local-dir work/pretrained` and use `--checkpoint work/pretrained`.
+The tool selects the directed view pair with the most retained edges and samples up to 16 links with a fixed seed. Figure 3 in the paper also compares Qwen and GeoRoute feature matches across three views; [see the figure](https://chenbangpu.github.io/GeoRoute/#visualization).
 
-For ReVSI, cache its manifest and set `--benchmark revsi`. Each evaluation writes raw responses, parsed answers and per-question scores to `predictions.jsonl`, and aggregate scores to `scores.json`. The strict column scores raw output strings; the extracted column scores the parsed answers. Use a fresh output directory for each run.
+For ReVSI, prepare the prescribed 32 views in order with the official question, instruction, choices, `ground_truth` and `question_type`. Run the same cache and eval commands with that manifest and `--benchmark revsi`. The released ReVSI evaluation covers 6,158 questions.
+
+## Reproduce training
+
+1. Complete the environment and VGGT setup above. Fetch the Qwen initialization for full-parameter SFT:
+
+   ```bash
+   hf download Qwen/Qwen3-VL-2B-Instruct --local-dir assets/Qwen3-VL-2B-Instruct
+   ```
+
+2. Use the [six-source split manifest and upstream links](data/README.md) to assemble `data/train.jsonl` from source annotations and media. It identifies **1,321,623 training examples** and **11,823 validation examples**. The public manifest provides membership; source media and corrected training text must be supplied separately. Each training row requires a unique ID, ordered RGB image paths, a question and an answer. Example schema:
+
+   ```json
+   {"id":"room-01-q1","media":["frames/01.jpg","frames/02.jpg"],"question":"Which chair is closer to the window?","choices":{"A":"Red chair","B":"Blue chair"},"answer":"B"}
+   ```
+
+3. Cache the training graphs before starting SFT. Start all commands from the same repository directory so relative paths resolve consistently.
+
+   ```bash
+   torchrun --standalone --nproc-per-node=4 run.py cache --manifest data/train.jsonl
+   torchrun --standalone --nproc-per-node=4 run.py train --manifest data/train.jsonl --output work/sft
+   ```
+
+4. Evaluate your final export by replacing `work/pretrained` with `work/sft/final` in step 4 of the quickstart.
+
+The training recipe uses one epoch, effective batch 64, microbatch 2, AdamW, peak learning rate 1e-5, cosine decay and 3% warmup. Four GPUs accumulate eight microbatches per optimizer step. The launcher uses FSDP full sharding within a single multi-GPU node and hybrid sharding across nodes. Multi-node runs require shared cache and output directories. For same-layout resume, repeat the training command with `--resume`. The trainer checkpoints every 100 steps and retains the latest two.
 
 ## Implementation
 
-| File | Responsibility |
+| Entry point | Responsibility |
 |---|---|
-| [model.py](georoute/model.py) | Patch order, weighted directed edges, transport blocks and four pre-merger hooks |
-| [inputs.py](georoute/inputs.py) | Shared pixel canvas, VGGT tracking and reusable geometry cache |
-| [run.py](run.py) | Cache construction, full-parameter training and checkpoint evaluation |
-| [scoring.py](georoute/scoring.py) | VSI and ReVSI answer scoring and aggregation |
+| [model.py](georoute/model.py) | Patch order, edge weights, sparse transport blocks and merger hooks |
+| [inputs.py](georoute/inputs.py) | Shared pixel canvas, VGGT tracking and graph cache |
+| [prepare_vsibench.py](scripts/prepare_vsibench.py) | Full benchmark manifest, ordered frames and answer prompts |
+| [run.py](run.py) | Cache, full-parameter SFT and checkpoint evaluation |
+| [scoring.py](georoute/scoring.py) | Answer extraction, benchmark grouping and macro-average |
 
-Code is distributed under the [MIT license](LICENSE). Weights and datasets retain their upstream terms. [Qwen backbone](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct) · [VGGT teacher](https://huggingface.co/facebook/VGGT-1B) · [VSI-Bench](https://huggingface.co/datasets/nyu-visionx/VSI-Bench)
+[Code license](LICENSE) · [Qwen backbone](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct) · [VGGT teacher](https://huggingface.co/facebook/VGGT-1B) · [VSI-Bench](https://huggingface.co/datasets/nyu-visionx/VSI-Bench)
