@@ -108,7 +108,7 @@ Checkpoints are saved every 100 optimizer steps. The latest two are retained. To
 ```bibtex
 @inproceedings{chen2027georoute,
   title     = {Geometry Routes Visual Semantics for Spatial Reasoning},
-  author    = {Chen, Bangpu and Li, Xu and Li, Tianyou and Lei, Qi and Mao, Zhihao},
+  author    = {Bangpu Chen and Xu Li and Tianyou Li and Qi Lei and Zhihao Mao},
   booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)},
   year      = {2027},
   url       = {https://chenbangpu.github.io/GeoRoute/GeoRoute.pdf}
