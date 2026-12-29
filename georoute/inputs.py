@@ -11,7 +11,7 @@ from pathlib import Path
 
 
 def canvas(path, side=448):
-    from PIL import Image
+    from PIL import Image, ImageOps
 
     with Image.open(path) as source:
         source = source.convert("RGB")
@@ -192,100 +192,99 @@ class GraphCache:
         return graph
 
     def build(self, row):
-        return build_view_graph(row["media"], self.teacher, self.config, self.device)
+        return self._build(row)
 
+    def _build(self, row):
+        import numpy as np
+        import torch
+        from .model import patch_layout, tracks_to_graph, build_graph
 
-def build_view_graph(media, teacher, config, device):
-    """Track the ordered views and build the same sparse graph used by GraphCache."""
-    import numpy as np
-    import torch
-    from .model import patch_layout, tracks_to_graph, build_graph
-
-    side = int(config.get("side", 448))
-    grid = side // 16
-    processed = [canvas(path, side) for path in media]
-    images = torch.stack(
-        [
-            torch.from_numpy(np.asarray(image).copy()).permute(2, 0, 1).float() / 255
-            for image, _ in processed
-        ]
-    ).to(device)
-    layout = patch_layout([(grid, grid)] * len(processed))
-    if len(processed) == 1:
-        return build_graph(layout["frame_ids"], [], [], [])
-    src = []
-    frames = []
-    coordinates = []
-    visibility = []
-    confidence = []
-    query_chunk = int(config.get("query_chunk", 128))
-    with torch.no_grad(), torch.autocast(device_type="cuda", dtype=torch.bfloat16):
-        for source in range(len(processed)):
-            # Native tracking queries originate in the FIRST view. Re-run
-            # ordered aggregation for each anchor rather than falsely using
-            # another frame's coordinates with first-view descriptors.
-            order = [source] + [i for i in range(len(processed)) if i != source]
-            ordered = images[order].unsqueeze(0)
-            features, start = teacher.aggregator(ordered)
-            nodes = (layout["frame_ids"] == source).nonzero().flatten()
-            centers = layout["centers"][nodes]
-            box = processed[source][1]["valid_box"]
-            keep = (
-                (centers[:, 0] >= box[0])
-                & (centers[:, 0] < box[2])
-                & (centers[:, 1] >= box[1])
-                & (centers[:, 1] < box[3])
-            )
-            nodes = nodes[keep]
-            for first in range(0, len(nodes), query_chunk):
-                selected = nodes[first : first + query_chunk]
-                queries = layout["centers"][selected].to(device).unsqueeze(0)
-                tracks, vis, conf = teacher.track_head(
-                    features,
-                    images=ordered,
-                    patch_start_idx=start,
-                    query_points=queries,
+        side = int(self.config.get("side", 448))
+        grid = side // 16
+        processed = [canvas(path, side) for path in row["media"]]
+        images = torch.stack(
+            [
+                torch.from_numpy(np.asarray(image).copy()).permute(2, 0, 1).float()
+                / 255
+                for image, _ in processed
+            ]
+        ).to(self.device)
+        layout = patch_layout([(grid, grid)] * len(processed))
+        if len(processed) == 1:
+            return build_graph(layout["frame_ids"], [], [], [])
+        src = []
+        frames = []
+        coordinates = []
+        visibility = []
+        confidence = []
+        query_chunk = int(self.config.get("query_chunk", 128))
+        with torch.no_grad(), torch.autocast(device_type="cuda", dtype=torch.bfloat16):
+            for source in range(len(processed)):
+                # Native tracking queries originate in the FIRST view. Re-run
+                # ordered aggregation for each anchor rather than falsely using
+                # another frame's coordinates with first-view descriptors.
+                order = [source] + [i for i in range(len(processed)) if i != source]
+                ordered = images[order].unsqueeze(0)
+                features, start = self.teacher.aggregator(ordered)
+                nodes = (layout["frame_ids"] == source).nonzero().flatten()
+                centers = layout["centers"][nodes]
+                box = processed[source][1]["valid_box"]
+                keep = (
+                    (centers[:, 0] >= box[0])
+                    & (centers[:, 0] < box[2])
+                    & (centers[:, 1] >= box[1])
+                    & (centers[:, 1] < box[3])
                 )
-                xy = tracks[-1][0].float().cpu()
-                vis = vis[0].float().cpu()
-                conf = conf[0].float().cpu()
-                for position, target in enumerate(order):
-                    if target == source:
-                        continue
-                    b = processed[target][1]["valid_box"]
-                    p = xy[position]
-                    valid = (
-                        (p[:, 0] >= b[0])
-                        & (p[:, 0] < b[2])
-                        & (p[:, 1] >= b[1])
-                        & (p[:, 1] < b[3])
+                nodes = nodes[keep]
+                for first in range(0, len(nodes), query_chunk):
+                    selected = nodes[first : first + query_chunk]
+                    queries = layout["centers"][selected].to(self.device).unsqueeze(0)
+                    tracks, vis, conf = self.teacher.track_head(
+                        features,
+                        images=ordered,
+                        patch_start_idx=start,
+                        query_points=queries,
                     )
-                    quantized = (p.div(16, rounding_mode="floor") + 0.5) * 16
-                    valid &= (
-                        (quantized[:, 0] >= b[0])
-                        & (quantized[:, 0] < b[2])
-                        & (quantized[:, 1] >= b[1])
-                        & (quantized[:, 1] < b[3])
-                    )
-                    src.extend(selected.tolist())
-                    frames.extend([target] * len(selected))
-                    coordinates.append(p)
-                    visibility.append(vis[position] * valid)
-                    confidence.append(conf[position])
-            del features
-    if not src:
-        return build_graph(layout["frame_ids"], [], [], [])
-    return tracks_to_graph(
-        src,
-        frames,
-        torch.cat(coordinates),
-        torch.cat(visibility),
-        torch.cat(confidence),
-        [(grid, grid)] * len(processed),
-        visibility_min=config.get("visibility_min", 0.5),
-        confidence_min=config.get("confidence_min", 0.5),
-        topk=config.get("topk", 8),
-    )
+                    xy = tracks[-1][0].float().cpu()
+                    vis = vis[0].float().cpu()
+                    conf = conf[0].float().cpu()
+                    for position, target in enumerate(order):
+                        if target == source:
+                            continue
+                        b = processed[target][1]["valid_box"]
+                        p = xy[position]
+                        valid = (
+                            (p[:, 0] >= b[0])
+                            & (p[:, 0] < b[2])
+                            & (p[:, 1] >= b[1])
+                            & (p[:, 1] < b[3])
+                        )
+                        quantized = (p.div(16, rounding_mode="floor") + 0.5) * 16
+                        valid &= (
+                            (quantized[:, 0] >= b[0])
+                            & (quantized[:, 0] < b[2])
+                            & (quantized[:, 1] >= b[1])
+                            & (quantized[:, 1] < b[3])
+                        )
+                        src.extend(selected.tolist())
+                        frames.extend([target] * len(selected))
+                        coordinates.append(p)
+                        visibility.append(vis[position] * valid)
+                        confidence.append(conf[position])
+                del features
+        if not src:
+            return build_graph(layout["frame_ids"], [], [], [])
+        return tracks_to_graph(
+            src,
+            frames,
+            torch.cat(coordinates),
+            torch.cat(visibility),
+            torch.cat(confidence),
+            [(grid, grid)] * len(processed),
+            visibility_min=self.config.get("visibility_min", 0.5),
+            confidence_min=self.config.get("confidence_min", 0.5),
+            topk=self.config.get("topk", 8),
+        )
 
 
 def load_teacher(source, checkpoint, device):

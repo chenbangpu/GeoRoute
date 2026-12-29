@@ -3,7 +3,7 @@
 **Geometry Routes Visual Semantics for Spatial Reasoning** · AAAI 2027<br>
 Bangpu Chen, Xu Li, Tianyou Li, Qi Lei, Zhihao Mao
 
-[v1.0.0](https://github.com/chenbangpu/GeoRoute/releases/tag/v1.0.0) · [Two-view demo](#two-view-demo) · [Project page](https://chenbangpu.github.io/GeoRoute/) · [Paper](https://chenbangpu.github.io/GeoRoute/GeoRoute.pdf) · [Model weights](https://huggingface.co/bangpu/GeoRoute-Qwen3-VL-2B) · [Predictions](results/branch/README.md) · [Citation](#citation)
+[Project page](https://chenbangpu.github.io/GeoRoute/) · [Paper](https://chenbangpu.github.io/GeoRoute/GeoRoute.pdf) · [Model weights](https://huggingface.co/bangpu/GeoRoute-Qwen3-VL-2B) · [Predictions](results/branch/README.md) · [Citation](#citation)
 
 GeoRoute uses VGGT point tracks to connect patches across views. Sparse Transport Blocks pass visual features along these links before each of the four Qwen3-VL mergers.
 
@@ -16,7 +16,7 @@ GeoRoute uses VGGT point tracks to connect patches across views. Sparse Transpor
 Linux · Python 3.12 · NVIDIA GPU with BF16 support · CUDA 12.6 example
 
 ```bash
-git clone --branch v1.0.0 https://github.com/chenbangpu/GeoRoute.git
+git clone https://github.com/chenbangpu/GeoRoute.git
 cd GeoRoute
 python3.12 -m venv .venv
 source .venv/bin/activate
@@ -30,36 +30,9 @@ python -m pip install -r requirements.txt pyarrow==18.1.0 opencv-python-headless
 mkdir -p assets work
 git clone https://github.com/facebookresearch/vggt.git assets/vggt
 git -C assets/vggt checkout a288dd0f14786c93483e45524328726ab7b1b4ce
-hf download facebook/VGGT-1B model.pt --revision 860abec7937da0a4c03c41d3c269c366e82abdf9 --local-dir assets/VGGT-1B
-hf download bangpu/GeoRoute-Qwen3-VL-2B --revision 20780b948f04e2cc1639f17d6d195daa890f7666 --local-dir work/pretrained
+hf download facebook/VGGT-1B model.pt --local-dir assets/VGGT-1B
+hf download bangpu/GeoRoute-Qwen3-VL-2B --local-dir work/pretrained
 ```
-
-## Two-view demo
-
-Run this from the repository root after the two setup steps above. The demo uses [two photos](https://github.com/facebookresearch/vggt/tree/a288dd0f14786c93483e45524328726ab7b1b4ce/examples/kitchen/images) included in the VGGT checkout. It builds one graph in memory, releases VGGT and then loads GeoRoute. No benchmark download or training is required.
-
-```bash
-python demo.py
-```
-
-Example from a single A100 with the released checkpoint
-
-```json
-{
-  "images": ["assets/vggt/examples/kitchen/images/00.png", "assets/vggt/examples/kitchen/images/08.png"],
-  "question": "Which view shows more of the rear of the yellow bulldozer, the first or the second?",
-  "edges": 261,
-  "response": "second"
-}
-```
-
-For your own scene, supply two overlapping views in the order referenced by the question.
-
-```bash
-python demo.py --images left.jpg right.jpg --question "Which view shows more of the chair behind the table?"
-```
-
-`edges` counts directed cross-view patch connections. A zero count means that the answer used no cross-view transport. The model returns its raw response. Counts and wording can vary with hardware and software versions.
 
 ## Full VSI-Bench
 
@@ -122,7 +95,6 @@ Checkpoints are saved every 100 optimizer steps. The latest two are retained. To
 
 | Entry point | Responsibility |
 |---|---|
-| [demo.py](demo.py) | Two-view inference with a question and optional user images |
 | [model.py](georoute/model.py) | Patch order, edge weights, sparse transport blocks and merger hooks |
 | [inputs.py](georoute/inputs.py) | Shared pixel canvas, VGGT tracking and graph cache |
 | [prepare_vsibench.py](scripts/prepare_vsibench.py) | Full benchmark manifest, ordered frames and answer prompts |
